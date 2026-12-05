@@ -65,9 +65,12 @@ The project integrates Python, SQL, SQLite, and Power BI with structured data qu
 
 Manufacturing accounted for approximately 32.5% of all severe injury reports. Texas and Florida collectively accounted for approximately 27.5% of reported incidents.
 
+
 ## Power BI Dashboards
 
 ### Industry & Injury Analysis
+
+![Industry and Injury Analysis Dashboard](OSHA_Industry_Injury_Dashboard.png)
 
 - Injury severity KPIs
 - Industry sector analysis
@@ -76,9 +79,11 @@ Manufacturing accounted for approximately 32.5% of all severe injury reports. Te
 - Affected body part analysis
 - Interactive slicers
 - Workplace safety insights
-![Industry and Injury Analysis Dashboard](OSHA_Industry_Injury_Dashboard.png)
+
 ### Geographic & Injury Trends
+
 ![Geographic and Injury Trends Dashboard](OSHA_Geographic_Trends_Dashboard.png)
+
 - Annual severe injury trends
 - Top 10 states by reported injuries
 - Monthly injury patterns
@@ -86,6 +91,7 @@ Manufacturing accounted for approximately 32.5% of all severe injury reports. Te
 - Geographic and temporal insights
 
 [View Power BI Dashboard Report (PDF)](OSHA_Severe_Injury_Analysis.pdf)
+
 
 ## Data Quality and Validation
 
